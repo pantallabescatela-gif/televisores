@@ -3,7 +3,7 @@
     "pollo": [
     {
      "descripcion": "POLLO Q POLLO X KG",
-     "precio": "3.75",
+     "precio": "3.80",
      "peso": "POR KG",
      "oferta": "no",
      "imagen":"./pollo/polloentero.webp"
@@ -17,7 +17,7 @@
   },
     {
     "descripcion": "POLLO AVEMPACA X KG",
-    "precio": "3.75",
+    "precio": "3.70",
     "peso": "POR KG",
     "oferta": "no",
     "imagen":"./pollo/PECHUGAPOLLO.webp"
@@ -45,7 +45,7 @@
   },
   {
     "descripcion": "FILET DE POLLO X KG",
-    "precio": "8.90"
+    "precio": "9.20"
     ,
     "peso": "POR KG",
     "oferta": "no",
@@ -75,7 +75,7 @@
   },
   {
     "descripcion":"ALAS DE POLLO X KG",
-    "precio": "4.95",
+    "precio": "5.20",
     "peso": "POR KG",
     "oferta": "no",
     "imagen":"./pollo/pollopicado.webp"
@@ -89,7 +89,7 @@
   },
    {
     "descripcion": "PATAS DE POLLO X KG",
-    "precio": "3.00",
+    "precio": "3.20",
     "peso": "POR KG",
     "oferta": "no",
     "imagen":"./pollo/pollopicado.webp"
@@ -103,7 +103,7 @@
   },
   {
     "descripcion": " MOLLEJA DE POLLO X KG",
-    "precio": "3.95",
+    "precio": "4.10",
     "peso": "POR KG",
     "oferta": "no",
     "imagen":"./pollo/pollopicado.webp"
@@ -119,7 +119,7 @@
   },
   {
     "descripcion": "HIGADO DE POLLO X KG",
-    "precio": "2.95",
+    "precio": "3.10",
     "peso": "POR KG",
     "oferta": "no",
     "imagen":"./pollo/pollopicado.webp"
@@ -133,7 +133,7 @@
   },
    {
     "descripcion": "GALLINA Q POLLO",
-    "precio": "3.60",
+    "precio": "3.70",
     "peso": "POR KG",
     "oferta": "no",
     "imagen":"./pollo/pollopicado.webp"
